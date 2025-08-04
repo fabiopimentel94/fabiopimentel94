@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá
 
-<!--
-**fabiopimentel94/fabiopimentel94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Meu nome é Fabio Augusto Campos Pimentel e sou estudante universitário. Natural de Palmas - Paraná. Apto para trabalhar em caráter remoto ou presencial.
 
-Here are some ideas to get you started:
+| Formação | Instituição | Ano |
+|----------|-------------|-----|
+| História | UFPI/UFSM | 2013 - 2019 |
+| Gestão Ambiental | UFSM | 2021 - 2024 |
+| Tec. Informática | UFSM | 2025 - |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Linguagens aprendidas
+
+| Lingua | Status |
+|--------|--------|
+| Phyton | Iniciante |
+| C | Iniciante |
+| HTML/CSS | Iniciante |
